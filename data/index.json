@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-11-28T10:13:39",
+  "generatedAt": "2026-12-01T12:29:59",
   "days": [
+    {
+      "date": "2026-12-01",
+      "newCount": 3,
+      "updatedCount": 0,
+      "itemCount": 3,
+      "highlightCount": 3,
+      "generatedAt": "2026-12-01T12:29:59+08:00"
+    },
     {
       "date": "2026-11-28",
       "newCount": 0,
