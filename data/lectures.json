@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-06T21:14:52",
+  "generatedAt": "2026-12-07T20:40:00",
   "items": [
+    {
+      "title": "Exterior Point Method for Completely Positive Factorization",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261207/i433446.html",
+      "date": "2026-12-11",
+      "start": "2026-12-11",
+      "note": "12月11日 10:30 · 张振跃 教授，深圳北理莫斯科大学/浙江大学 · 西大楼108",
+      "source": "数学学院",
+      "column": "近期报告"
+    },
     {
       "title": "Characteristic Polynomials, Kippenhahn’s Conjecture, and Group Representations",
       "url": "http://math.nju.edu.cn/xsbg/jrbg/20261203/i433322.html",
@@ -18,6 +27,42 @@
       "note": "12月9日 16:00 · 黄婧玥 · 戊己庚四楼北、腾讯会议",
       "source": "数学学院",
       "column": "近期报告"
+    },
+    {
+      "title": "遍历理论系列报告",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261207/i433408.html",
+      "date": "2026-12-09",
+      "start": "2026-12-09",
+      "note": "12月9日 15:00 · Kyewon Koh Park 教授 (韩国高等研究院)、魏达仁 教授 (新加坡国立大学)、张国华 教授 (复旦大学) · 西大楼 308",
+      "source": "数学学院",
+      "column": "近期报告"
+    },
+    {
+      "title": "【数学所讲座】概率计量逻辑及其研究进展",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261207/i433416.html",
+      "date": "2026-12-08",
+      "start": "2026-12-08",
+      "note": "12月8日 10:30 · 周红军 陕西师范大学 · 西大楼108",
+      "source": "数学学院",
+      "column": "近期报告"
+    },
+    {
+      "title": "12月10日名师讲坛-杨阳副教授：连接量子与经典：高效描述氢相关化学过程中的零点效应",
+      "url": "https://chem.nju.edu.cn/fc/28/c12640a850984/page.htm",
+      "date": "2026-12-07",
+      "start": "2026-12-10",
+      "note": "12月10日",
+      "source": "化学学院",
+      "column": "学术交流"
+    },
+    {
+      "title": "法学院学术系列讲座之二百六十二期海报",
+      "url": "https://law.nju.edu.cn/info/2261/28921.htm",
+      "date": "2026-12-07",
+      "start": "",
+      "note": "",
+      "source": "法学院",
+      "column": "学术活动"
     },
     {
       "title": "12月9日 Jingguang Chen教授 面向可持续化学品生产的催化过程",
@@ -189,24 +234,6 @@
       "note": "",
       "source": "生命科学学院",
       "column": "学术交流"
-    },
-    {
-      "title": "讲座预告｜数字人文:连接文化、数据与意义",
-      "url": "https://history.nju.edu.cn/f0/eb/c28501a848107/page.htm",
-      "date": "2026-11-06",
-      "start": "",
-      "note": "",
-      "source": "历史学院",
-      "column": "学术讲座"
-    },
-    {
-      "title": "第十届刑辩经纬论坛：数智时代刑事辩护的挑战与机遇会议议程",
-      "url": "https://law.nju.edu.cn/info/2261/28371.htm",
-      "date": "2026-11-06",
-      "start": "",
-      "note": "",
-      "source": "法学院",
-      "column": "学术活动"
     }
   ],
   "portals": [
