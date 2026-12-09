@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T20:21:06+08:00",
+  "stats": {
+    "new": 3,
+    "updated": 0,
+    "sources": 1
+  },
+  "sources": [
+    {
+      "name": "教务处",
+      "column": "公告通知",
+      "items": [
+        {
+          "item_key": "c26263a851204",
+          "title": "12月12日考试封闭、清理教室的通知",
+          "url": "https://jw.nju.edu.cn/fd/04/c26263a851204/page.htm",
+          "publish_date": "2026-12-08",
+          "summary": "12月12日考试期间多校区教学楼封闭，学生须在11日晚前带走教室个人物品。",
+          "tags": [
+            "事务",
+            "学业"
+          ],
+          "deadline": "2026-12-11",
+          "highlight": true,
+          "highlight_reason": "教室清理需及时带走个人物品",
+          "status": "new",
+          "body_state": "ok",
+          "attachments": []
+        },
+        {
+          "item_key": "c26263a851207",
+          "title": "全国大学英语四、六级考试考前温馨提示",
+          "url": "https://jw.nju.edu.cn/fd/07/c26263a851207/page.htm",
+          "publish_date": "2026-12-08",
+          "summary": "四六级考试12月12日举行，考生须提前打印准考证并备齐证件、耳机等用品。",
+          "tags": [
+            "学业",
+            "手续"
+          ],
+          "deadline": "2026-12-12",
+          "highlight": true,
+          "highlight_reason": "四六级考试临近需备齐证件",
+          "status": "new",
+          "body_state": "ok",
+          "attachments": []
+        },
+        {
+          "item_key": "c26263a851448",
+          "title": "2026年度南京大学本科招生工作先进集体和先进个人名单公示",
+          "url": "https://jw.nju.edu.cn/fd/f8/c26263a851448/page.htm",
+          "publish_date": "2026-12-09",
+          "summary": "本科招生工作先进集体和先进个人名单公示，师生可在12月11日前向招生办反馈异议。",
+          "tags": [
+            "事务"
+          ],
+          "deadline": "2026-12-11",
+          "highlight": false,
+          "highlight_reason": "",
+          "status": "new",
+          "body_state": "ok",
+          "attachments": [
+            {
+              "name": "2026年度南京大学本科招生工作先进集体和先进个人名单公示.docx",
+              "url": "https://jw.nju.edu.cn/_upload/article/files/7b/11/db06ec15458baa183faa58bb0ef3/2cfb0432-390a-48fb-b43a-54e0c158dad6.docx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "portals": [
+    {
+      "name": "教务处",
+      "column": "公告通知",
+      "url": "https://jw.nju.edu.cn/ggtz/list.htm",
+      "login": false
+    },
+    {
+      "name": "学生交流办公室",
+      "column": "通知通告",
+      "url": "https://stuex.nju.edu.cn/2539/list.htm",
+      "login": false
+    },
+    {
+      "name": "五育",
+      "column": "活动报名",
+      "url": "https://ndwy.nju.edu.cn/dztml/#/index/hdgc",
+      "login": true
+    },
+    {
+      "name": "志愿服务",
+      "column": "活动中心",
+      "url": "https://youth.nju.edu.cn/tw/#/legacy?target=/zyz/hdzx&me=MGRmODJjNmEtOTNiZi00MjJjLTk3MWEtMTJmOTdhZjIzYmRj",
+      "login": true
+    },
+    {
+      "name": "选课批次",
+      "column": "选课公告",
+      "url": "https://xk.nju.edu.cn/",
+      "login": false
+    },
+    {
+      "name": "选课公告",
+      "column": "选课公告",
+      "url": "https://xk.nju.edu.cn/xsxkapp/sys/xsxkapp/*default/publicinfo.do?type=notice",
+      "login": false
+    },
+    {
+      "name": "办事大厅通知",
+      "column": "通知公告",
+      "url": "https://ehallapp.nju.edu.cn/psfw/sys/tzggapp/*default/index.do",
+      "login": true
+    },
+    {
+      "name": "教服平台通知",
+      "column": "通知公告",
+      "url": "https://ehall.nju.edu.cn/portal/html/select_role.html?appId=7170579276974719",
+      "login": true
+    }
+  ],
+  "errors": [
+    {
+      "source": "五育",
+      "reason": "会话已失效"
+    },
+    {
+      "source": "志愿服务",
+      "reason": "会话已失效"
+    },
+    {
+      "source": "办事大厅通知",
+      "reason": "会话已失效"
+    },
+    {
+      "source": "教服平台通知",
+      "reason": "会话已失效"
+    }
+  ]
+}
