@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:45:01",
+  "generatedAt": "2026-12-12T20:23:52",
   "items": [
     {
       "title": "【本科生论坛】从整数拆分到顶点代数",
@@ -7,6 +7,15 @@
       "date": "2026-12-16",
       "start": "2026-12-16",
       "note": "12月16日 16:00 · 戴烜中 · 戊己庚四楼北",
+      "source": "数学学院",
+      "column": "近期报告"
+    },
+    {
+      "title": "A sharp Sobolev trace inequality in the unit ball",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261211/i433751.html",
+      "date": "2026-12-15",
+      "start": "2026-12-15",
+      "note": "12月15日 16:00 · 李一梅 (北京交通大学） · 蒙民伟楼1105",
       "source": "数学学院",
       "column": "近期报告"
     },
@@ -20,22 +29,58 @@
       "column": "近期报告"
     },
     {
-      "title": "Exterior Point Method for Completely Positive Factorization",
-      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261207/i433446.html",
+      "title": "12月18日戴安邦学术讲坛-施剑林院士：广义催化概念及其纳米催化医学应用",
+      "url": "https://chem.nju.edu.cn/00/02/c12640a851970/page.htm",
       "date": "2026-12-11",
-      "start": "2026-12-11",
-      "note": "12月11日 10:30 · 张振跃 教授，深圳北理莫斯科大学/浙江大学 · 西大楼108",
-      "source": "数学学院",
-      "column": "近期报告"
+      "start": "2026-12-18",
+      "note": "12月18日",
+      "source": "化学学院",
+      "column": "学术交流"
     },
     {
-      "title": "Characteristic Polynomials, Kippenhahn’s Conjecture, and Group Representations",
-      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261203/i433322.html",
-      "date": "2026-12-10",
-      "start": "2026-12-10",
-      "note": "12月10日 16:30 · 杨容伟 教授（纽约州立大学奥尔巴尼分校） · 西大楼108",
-      "source": "数学学院",
-      "column": "近期报告"
+      "title": "12月14日名师讲坛-刘倩研究员：面向病因学的环境健康分析",
+      "url": "https://chem.nju.edu.cn/ff/c9/c12640a851913/page.htm",
+      "date": "2026-12-11",
+      "start": "2026-12-14",
+      "note": "12月14日",
+      "source": "化学学院",
+      "column": "学术交流"
+    },
+    {
+      "title": "”蝌蚪“学术讲座：Spatial hepatocyte identity dictates divergent responses to oncogenic β-catenin activation",
+      "url": "https://life.nju.edu.cn/00/0e/c12967a851982/page.htm",
+      "date": "2026-12-11",
+      "start": "",
+      "note": "",
+      "source": "生命科学学院",
+      "column": "学术交流"
+    },
+    {
+      "title": "\"蝌蚪“学术讲座：野生来源啮齿动物肠道菌群解析：谱系共生与疾病研究",
+      "url": "https://life.nju.edu.cn/00/0d/c12967a851981/page.htm",
+      "date": "2026-12-11",
+      "start": "",
+      "note": "",
+      "source": "生命科学学院",
+      "column": "学术交流"
+    },
+    {
+      "title": "2026年12月12日学术报告 - Assoc. Prof. Aniket Basu Roy",
+      "url": "https://cs.nju.edu.cn/00/07/c1706a851975/page.htm",
+      "date": "2026-12-11",
+      "start": "2026-12-12",
+      "note": "12月12日",
+      "source": "计算机学院",
+      "column": "会议讲座信息"
+    },
+    {
+      "title": "2026年12月12日“软件新技术讲坛”学术报告 - 黄民烈 长聘教授",
+      "url": "https://cs.nju.edu.cn/ff/ff/c1706a851967/page.htm",
+      "date": "2026-12-11",
+      "start": "2026-12-12",
+      "note": "12月12日",
+      "source": "计算机学院",
+      "column": "会议讲座信息"
     },
     {
       "title": "点石成金·产教融合创新论坛 第一期 三江地区复合成矿作用研究与勘查进展",
@@ -45,15 +90,6 @@
       "note": "",
       "source": "地球科学与工程学院",
       "column": "学术报告"
-    },
-    {
-      "title": "12月11日名师讲坛-陈春来副教授：单分子荧光：从分子动态表征到AI赋能技术的开发",
-      "url": "https://chem.nju.edu.cn/fd/05/c12640a851205/page.htm",
-      "date": "2026-12-08",
-      "start": "2026-12-11",
-      "note": "12月11日",
-      "source": "化学学院",
-      "column": "学术交流"
     },
     {
       "title": "12月14日名师讲坛-段昊泓副教授：电催化合成化学品",
@@ -72,33 +108,6 @@
       "note": "",
       "source": "图书馆",
       "column": "资源动态"
-    },
-    {
-      "title": "“风云英华”学术讲座第129期 陈思宇教授",
-      "url": "https://as.nju.edu.cn/fc/c3/c11321a851139/page.htm",
-      "date": "2026-12-08",
-      "start": "2026-12-11",
-      "note": "12月11日 下午2:30-4:00 · 陈思宇 教授（兰州大学） · 二楼院史馆报告厅 报告",
-      "source": "大气科学学院",
-      "column": "报告讲座"
-    },
-    {
-      "title": "2026年12月10日“软件新技术讲坛”学术报告 - 张振跃 教授",
-      "url": "https://cs.nju.edu.cn/fc/d0/c1706a851152/page.htm",
-      "date": "2026-12-08",
-      "start": "2026-12-10",
-      "note": "12月10日",
-      "source": "计算机学院",
-      "column": "会议讲座信息"
-    },
-    {
-      "title": "12月10日名师讲坛-杨阳副教授：连接量子与经典：高效描述氢相关化学过程中的零点效应",
-      "url": "https://chem.nju.edu.cn/fc/28/c12640a850984/page.htm",
-      "date": "2026-12-07",
-      "start": "2026-12-10",
-      "note": "12月10日",
-      "source": "化学学院",
-      "column": "学术交流"
     },
     {
       "title": "法学院学术系列讲座之二百六十二期海报",
@@ -212,42 +221,6 @@
       "title": "“水落石出”学术报告第35期——旱区地下水补径排与生态适应性",
       "url": "http://es.nju.edu.cn/f2/ef/c22458a848623/page.htm",
       "date": "2026-11-12",
-      "start": "",
-      "note": "",
-      "source": "地球科学与工程学院",
-      "column": "学术报告"
-    },
-    {
-      "title": "“蝌蚪”学术讲座：The Legacy of Non-native Plant Introductions:Insights from Canada",
-      "url": "https://life.nju.edu.cn/f2/85/c12967a848517/page.htm",
-      "date": "2026-11-11",
-      "start": "",
-      "note": "",
-      "source": "生命科学学院",
-      "column": "学术交流"
-    },
-    {
-      "title": "”蝌蚪“学术讲座：解码人体微生物化学语言",
-      "url": "https://life.nju.edu.cn/f2/83/c12967a848515/page.htm",
-      "date": "2026-11-11",
-      "start": "",
-      "note": "",
-      "source": "生命科学学院",
-      "column": "学术交流"
-    },
-    {
-      "title": "\"蝌蚪“学术讲座：From Genomes to Molecules: Advancing Natural Product Research through ACS Journals",
-      "url": "https://life.nju.edu.cn/f2/82/c12967a848514/page.htm",
-      "date": "2026-11-11",
-      "start": "",
-      "note": "",
-      "source": "生命科学学院",
-      "column": "学术交流"
-    },
-    {
-      "title": "Part 1:The thermal evolution of cratonic mantle roots by superdeep diamonds. Part 2:Deep cool subduction as constrained",
-      "url": "http://es.nju.edu.cn/f2/0b/c22458a848395/page.htm",
-      "date": "2026-11-10",
       "start": "",
       "note": "",
       "source": "地球科学与工程学院",
