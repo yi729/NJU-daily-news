@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-16T21:30:52",
+  "generatedAt": "2026-12-17T23:11:55",
   "items": [
+    {
+      "title": "【数学所讲座】Rigidity of Nef Classes on K3 Surfaces",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261217/i433959.html",
+      "date": "2026-12-23",
+      "start": "2026-12-23",
+      "note": "12月23日 10:10 · 欧阳泽轩 西湖大学 · 西大楼308",
+      "source": "数学学院",
+      "column": "近期报告"
+    },
+    {
+      "title": "【数学所讲座】On the Willmore problem for 2-tori in the n-sphere",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261217/i433957.html",
+      "date": "2026-12-23",
+      "start": "2026-12-23",
+      "note": "12月23日 09:00 · 王鹏 福建师范大学 · 西大楼308",
+      "source": "数学学院",
+      "column": "近期报告"
+    },
     {
       "title": "Dissipative solutions to a Beris-Edwards type model for compressible nematic liquid crystals",
       "url": "http://math.nju.edu.cn/xsbg/jrbg/20261214/i433849.html",
@@ -11,13 +29,31 @@
       "column": "近期报告"
     },
     {
-      "title": "【本科生论坛】从整数拆分到顶点代数",
-      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261210/i433631.html",
-      "date": "2026-12-16",
-      "start": "2026-12-16",
-      "note": "12月16日 16:00 · 戴烜中 · 戊己庚四楼北",
+      "title": "面向高维矩阵与张量数据的统计学习与结构推断",
+      "url": "http://math.nju.edu.cn/xsbg/jrbg/20261217/i433955.html",
+      "date": "2026-12-18",
+      "start": "2026-12-18",
+      "note": "12月18日 15:00 · 刘春玲（香港理工大学） · 蒙民伟楼1104",
       "source": "数学学院",
       "column": "近期报告"
+    },
+    {
+      "title": "「公共管理学术沙龙」79讲预告 || 公共管理理论研究的英文写作教训与经验",
+      "url": "https://public.nju.edu.cn/xsky/xsjz/20261217/i433992.html",
+      "date": "2026-12-17",
+      "start": "",
+      "note": "",
+      "source": "政府管理学院",
+      "column": "学术交流"
+    },
+    {
+      "title": "法学院学术系列讲座之二百六十三期海报",
+      "url": "https://law.nju.edu.cn/info/2261/29001.htm",
+      "date": "2026-12-17",
+      "start": "",
+      "note": "",
+      "source": "法学院",
+      "column": "学术活动"
     },
     {
       "title": "粒子物理学术报告：自旋、轨道角动量及涡旋粒子",
@@ -72,24 +108,6 @@
       "note": "",
       "source": "电子科学与工程学院",
       "column": "讲座信息"
-    },
-    {
-      "title": "2026.12.16泰康医学学术报告：基于肿瘤基因组特征的临床转化研究",
-      "url": "https://med.nju.edu.cn/00/f7/c53059a852215/page.htm",
-      "date": "2026-12-14",
-      "start": "2026-12-16",
-      "note": "12月16日",
-      "source": "医学院",
-      "column": "学术交流"
-    },
-    {
-      "title": "2026.12.16泰康医学学术报告：Pathogenic Roles of EBV in Lymphoma— Friend or Foe?",
-      "url": "https://med.nju.edu.cn/00/f6/c53059a852214/page.htm",
-      "date": "2026-12-14",
-      "start": "2026-12-16",
-      "note": "12月16日",
-      "source": "医学院",
-      "column": "学术交流"
     },
     {
       "title": "“南雍地学大讲堂”第十二期 大陆碰撞成矿理论创建及应用",
@@ -261,15 +279,6 @@
       "note": "",
       "source": "政府管理学院",
       "column": "学术交流"
-    },
-    {
-      "title": "中德法学研究所“中德法学论坛”第183期海报",
-      "url": "https://law.nju.edu.cn/info/2261/28631.htm",
-      "date": "2026-11-16",
-      "start": "",
-      "note": "",
-      "source": "法学院",
-      "column": "学术活动"
     }
   ],
   "portals": [
